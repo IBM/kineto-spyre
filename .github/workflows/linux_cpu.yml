@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 180 # 3 hours
     steps:
       - name: Checkout Kineto
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           path: kineto
           submodules: recursive
