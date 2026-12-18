@@ -28,7 +28,7 @@
   "devDependencies": {
     "@types/react": "^16.9.51",
     "@types/react-dom": "^16.9.8",
-    "cross-env": "^7.0.2",
+    "cross-env": "^10.0.0",
     "css-loader": "7.1.5",
     "html-webpack-plugin": "^5.3.1",
     "inline-chunk-html-plugin": "^1.1.1",
