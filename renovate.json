@@ -2,5 +2,22 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended"
+  ],
+  "packageRules": [
+    {
+      "description": "Group non-major frontend dependency updates",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchFileNames": [
+        "tb_plugin/fe/package.json"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "groupName": "frontend non-major dependencies",
+      "groupSlug": "frontend-non-major"
+    }
   ]
 }
