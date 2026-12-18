@@ -41,7 +41,7 @@
     "webpack-dev-server": "^5.2.1"
   },
   "resolutions": {
-    "portable-fetch/**/node-fetch": "2.7.0",
+    "portable-fetch/**/node-fetch": "3.3.2",
     "webpack/**/browserslist": "^4.16.5",
     "postcss/**/nanoid": "^3.1.31",
     "@types/react": "17.0.95",
