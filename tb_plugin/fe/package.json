@@ -15,7 +15,7 @@
     "@material-ui/core": "^4.11.3",
     "@material-ui/icons": "^4.11.2",
     "@material-ui/styles": "^4.11.5",
-    "antd": "^4.17.0",
+    "antd": "^6.0.0",
     "browserslist": "^4.28.7",
     "clsx": "2.1.1",
     "nanoid": "^3.3.18",
